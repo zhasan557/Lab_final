@@ -1,0 +1,4 @@
+body { background: #f5f7fb; }
+.event-card { border: 0; box-shadow: 0 .25rem 1rem rgba(20,35,60,.08); height: 100%; }
+.stat-card { border: 0; box-shadow: 0 .2rem .8rem rgba(20,35,60,.07); }
+.table thead th { white-space: nowrap; }
