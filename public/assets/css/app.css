@@ -1,4 +1,7 @@
-body { background: #f5f7fb; }
+body { background: #f5f7fb; min-height: 100vh; }
 .event-card { border: 0; box-shadow: 0 .25rem 1rem rgba(20,35,60,.08); height: 100%; }
 .stat-card { border: 0; box-shadow: 0 .2rem .8rem rgba(20,35,60,.07); }
 .table thead th { white-space: nowrap; }
+.auth-card { max-width: 540px; margin: 0 auto; }
+.verification-link { overflow-wrap: anywhere; }
+.hero-panel { color: #fff; background: linear-gradient(120deg, #0d6efd, #264b96); }
